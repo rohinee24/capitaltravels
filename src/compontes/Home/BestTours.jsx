@@ -11,13 +11,13 @@ const tours = [
     tags: ["UNESCO", "Heritage"],
     accent: "#E05A1A",
     description: "Explore two UNESCO World Heritage Sites — Ajanta's ancient Buddhist cave paintings and Ellora's magnificent Kailasa Temple — in a private AC vehicle with an experienced driver.",
-    highlights: [
-      "Explore the world-famous Ajanta Caves",
-      "Discover Ellora's magnificent Kailasa Temple",
-      "Admire ancient sculptures, paintings & architecture",
-      "Private AC transportation included",
-      "Flexible sightseeing at your own pace",
-    ],
+    // highlights: [
+    //   "Explore the world-famous Ajanta Caves",
+    //   "Discover Ellora's magnificent Kailasa Temple",
+    //   "Admire ancient sculptures, paintings & architecture",
+    //   "Private AC transportation included",
+    //   "Flexible sightseeing at your own pace",
+    // ],
     note: "Professional guide available as optional add-on. Final pricing may vary based on vehicle, group size & date.",
   },
   {
@@ -29,7 +29,7 @@ const tours = [
     tags: ["UNESCO", "Kailasa Temple"],
     accent: "#E05A1A",
     description: "Marvel at the monolithic Kailasa Temple and 34 extraordinary rock-cut caves spanning Hindu, Buddhist and Jain traditions. One of India's greatest archaeological wonders.",
-    highlights: ["Kailasa Temple visit", "34 caves across 3 faiths", "Private AC vehicle"],
+    // highlights: ["Kailasa Temple visit", "34 caves across 3 faiths", "Private AC vehicle"],
     note: "Guide available as add-on. Pricing varies by group.",
   },
   {
@@ -41,19 +41,19 @@ const tours = [
     tags: ["Spiritual", "Pilgrimage"],
     accent: "#E05A1A",
     description: "Visit the sacred Shirdi Sai Baba Temple and experience the divine aura of one of Maharashtra's most revered pilgrimage destinations. Peaceful, comfortable and well organised.",
-    highlights: ["Sai Baba Temple darshan", "Dwarkamai & Chavadi visit", "Safe AC travel"],
+    // highlights: ["Sai Baba Temple darshan", "Dwarkamai & Chavadi visit", "Safe AC travel"],
     note: "Available daily. Flexible pickup from your location.",
   },
   {
     id: 4,
     image: "/ajantacaves.jpg",
     location: "Buldhana, Maharashtra",
-    title: "Lonar Crater Lake Tour",
+    title: "Lonar( mitaride creator )",
     duration: "1 Day",
     tags: ["Nature", "Unique"],
     accent: "#E05A1A",
     description: "Explore the Lonar Crater — one of the world's only saltwater meteorite impact craters, surrounded by ancient temples and lush forest. A rare and unforgettable natural wonder.",
-    highlights: ["Meteorite crater lake", "Ancient temples on crater rim", "Private AC vehicle"],
+    // highlights: ["Meteorite crater lake", "Ancient temples on crater rim", "Private AC vehicle"],
     note: "Best visited early morning. Pickup from Aurangabad.",
   },
   {
@@ -64,7 +64,7 @@ const tours = [
     duration: "1 Day",
     tags: ["Sightseeing", "History"],
     accent: "#E05A1A",
-    description: "Discover the City of Gates — Bibi Ka Maqbara, Daulatabad Fort, Panchakki watermill and the scenic Aurangabad Caves. A full-day guided tour through Marathwada's heritage.",
+    description: "Explore Aurangabad's heritage with visits to Bibi Ka Maqbara, Aurangabad Caves, Soneri Mahal, and Chhatrapati Shivaji Maharaj Museum. Experience the city's rich history, culture, and beautiful architecture in one memorable city tour.",
     highlights: ["Bibi Ka Maqbara (Mini Taj)", "Daulatabad Fort", "Panchakki & Aurangabad Caves"],
     note: "Includes all major city landmarks. Guide available.",
   },
@@ -72,11 +72,11 @@ const tours = [
     id: 6,
     image: "/ellora2.jpg",
     location: "Aurangabad, Maharashtra",
-    title: "Aurangabad Heritage City Tour",
+    title: "Grishneshwar, Shani Shingnapur, Shirdi, Trimbakeshwar & Bhimashankar Tour",
     duration: "1 Day",
     tags: ["Heritage", "Culture"],
     accent: "#E05A1A",
-    description: "An in-depth city heritage tour covering Aurangabad Caves, Bibi Ka Maqbara, Soneri Mahal, Chhatrapati Shivaji Maharaj Museum and other landmark sites of historic Aurangabad.",
+    description: "Enjoy a spiritual pilgrimage covering Grishneshwar, Shani Shingnapur, Shirdi, Trimbakeshwar, and Bhimashankar temples. Experience Maharashtra's sacred destinations, rich traditions, and divine heritage in one memorable tour.",
     highlights: ["Soneri Mahal & Shivaji Museum", "Bibi Ka Maqbara", "Aurangabad Caves"],
     note: "Customisable itinerary. AC vehicle & driver included.",
   },
@@ -88,7 +88,7 @@ const tours = [
     duration: "3 Days",
     tags: ["Spiritual", "Jyotirlinga"],
     accent: "#E05A1A",
-    description: "A sacred journey through Maharashtra's most revered Jyotirlinga temples — Bhimashankar, Trimbakeshwar, Grishneshwar, Shirdi, Shani Shingnapur, Parli Vaijnath and Nagnath.",
+    description: "A sacred journey through Maharashtra's most revered Jyotirlinga temples shridi Shani shinganapur, purli vajrnath, Nagnath.",
     highlights: ["7 sacred Jyotirlinga temples", "Shirdi & Shani Shingnapur", "Private AC vehicle"],
     note: "Itinerary customisable. Hotel suggestions available.",
   },
@@ -222,7 +222,7 @@ const TourCard = ({ tour, index }) => {
         <p className="text-gray-500 text-xs leading-relaxed mb-4">{tour.description}</p>
 
         {/* Highlights */}
-        <div className="mb-4">
+        {/* <div className="mb-4">
           <p className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Tour Highlights</p>
           <ul className="flex flex-col gap-1.5">
             {tour.highlights.map((h, i) => (
@@ -242,7 +242,7 @@ const TourCard = ({ tour, index }) => {
               </li>
             ))}
           </ul>
-        </div>
+        </div> */}
 
         {/* Note */}
         <p

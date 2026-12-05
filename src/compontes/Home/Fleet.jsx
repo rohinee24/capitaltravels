@@ -11,7 +11,7 @@ const vehicles = [
     capacity: "1–4 Passengers",
     features: ["AC", "Comfortable", "City & Outstation"],
     desc: "Perfect for individuals and small groups. Clean, air-conditioned sedans ideal for city rides, airport transfers and outstation trips.",
-    image: "/sedan.jpg",
+    image: "/fleet/sedar.jpeg",
   },
   {
     id: "02",
@@ -21,7 +21,7 @@ const vehicles = [
     capacity: "1–7 Passengers",
     features: ["AC", "Spacious Boot", "Premium Comfort"],
     desc: "Maharashtra's most trusted family SUV. Spacious, smooth and powerful — ideal for long-distance tours and group travel.",
-    image: "/suv.jpg",
+    image: "/fleet/crysta.jpeg",
   },
   {
     id: "03",
@@ -31,7 +31,7 @@ const vehicles = [
     capacity: "9–17 Passengers",
     features: ["AC", "Push-Back Seats", "Wide Windows"],
     desc: "Spacious tempo traveller with reclining seats and wide windows — perfect for pilgrimages, family outings and group tours.",
-    image: "/tempo.jpg",
+    image: "/fleet/tempo.jpeg",
   },
   {
     id: "04",
@@ -41,7 +41,7 @@ const vehicles = [
     capacity: "1–8 Passengers",
     features: ["AC", "Rugged Build", "Off-Road Capable"],
     desc: "A sturdy and reliable vehicle built for all terrains. Ideal for adventure trips, rural destinations and tough Maharashtra roads.",
-    image: "/suv.jpg",
+    image: "/fleet/force.jpeg",
   },
   {
     id: "05",
@@ -51,7 +51,7 @@ const vehicles = [
     capacity: "17–20 Passengers",
     features: ["AC", "Overhead Storage", "PA System"],
     desc: "Comfortable mini bus for corporate events, school trips, religious tours and large family groups across Maharashtra.",
-    image: "/minibus.jpg",
+    image: "/fleet/nimibus.jpeg",
   },
   {
     id: "06",

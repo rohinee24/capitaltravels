@@ -53,9 +53,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3 mb-5 group w-fit">
-              <div className="w-11 h-11 bg-[#E05A1A] rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
-                <span className="text-white font-heading font-black text-base">CT</span>
-              </div>
+              <img src="/logo.PNG" alt="Capital Travels" className="h-11 w-auto object-contain group-hover:scale-105 transition-transform duration-300" />
               <div>
                 <p className="font-heading font-black text-white text-sm tracking-widest uppercase">Capital Travels</p>
                 <p className="text-[#E05A1A] text-[10px] font-medium">Comfort on Wheels</p>

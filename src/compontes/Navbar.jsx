@@ -117,15 +117,14 @@ const Navbar = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
 
-            {/* ── Logo ── */}
+            {/* Logo */}
             <Link to="/" className="flex items-center gap-3 group flex-shrink-0">
               <div className="relative">
-                <div className="w-11 h-11 bg-gradient-to-br from-[#E05A1A] to-[#C04A10] rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-all duration-300">
-                  <span className="text-white font-black text-base leading-none tracking-tight">CT</span>
-                </div>
-                <div className="absolute -bottom-1 -right-1 w-3.5 h-3.5 bg-green-500 rounded-full border-2 border-white flex items-center justify-center">
-                  <span className="text-white text-[6px] font-black">✓</span>
-                </div>
+                <img
+                  src="/logo.PNG"
+                  alt="Capital Travels"
+                  className="h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
               <div className="leading-tight">
                 <p className={`font-black text-sm tracking-widest uppercase transition-colors duration-300 ${scrolled ? "text-[#1A1A2E]" : "text-white"}`}>
@@ -304,9 +303,7 @@ const Navbar = () => {
           {/* Panel header */}
           <div className="bg-gradient-to-br from-[#1A1A2E] to-gray-900 px-6 py-7">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-[#E05A1A] rounded-xl flex items-center justify-center">
-                <span className="text-white font-black text-base">CT</span>
-              </div>
+              <img src="/logo.PNG" alt="Capital Travels" className="h-10 w-auto object-contain" />
               <div>
                 <p className="text-white font-black text-sm tracking-widest uppercase">Capital Travels</p>
                 <p className="text-orange-300 text-[10px]">Comfort on Wheels</p>
