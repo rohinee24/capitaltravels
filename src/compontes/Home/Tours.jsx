@@ -72,7 +72,9 @@ const Tours = () => {
           <p className="section-subtitle">Popular Destinations</p>
           <h2 className="section-title">Tour Packages</h2>
           <p className="section-desc">
-            Handcrafted itineraries designed to give you the best of Aurangabad and beyond.
+  
+            Discover the Best Tours
+of Your Choice
           </p>
         </div>
 

@@ -10,8 +10,7 @@ const tours = [
     duration: "10 Hours",
     tags: ["UNESCO", "Heritage"],
     accent: "#E05A1A",
-    description: "Experience the beauty and history of two UNESCO World Heritage Sites with a memorable private tour from Aurangabad. Explore magnificent rock-cut architecture, ancient Buddhist paintings, and breathtaking temples — in a private AC vehicle with an experienced driver.",
-    pickup: "Aurangabad, Maharashtra",
+    description: "Explore two UNESCO World Heritage Sites — Ajanta's ancient Buddhist cave paintings and Ellora's magnificent Kailasa Temple — in a private AC vehicle with an experienced driver.",
     highlights: [
       "Explore the world-famous Ajanta Caves",
       "Discover Ellora's magnificent Kailasa Temple",
@@ -25,145 +24,73 @@ const tours = [
     id: 2,
     image: "/ellora.jpg",
     location: "Aurangabad, Maharashtra",
-    title: "2-Day Private Ajanta & Ellora Tour with Expert Guide — Aurangabad",
-    duration: "2 Days",
-    tags: ["Private", "Guided"],
+    title: "Ellora Caves Tour",
+    duration: "1 Day",
+    tags: ["UNESCO", "Kailasa Temple"],
     accent: "#E05A1A",
-    description: "Dive deep into the UNESCO-listed wonders of Aurangabad on this private 2-day guided sightseeing tour. Visit the ancient Buddhist paintings of Ajanta and the rock-cut architectural marvel of Ellora's Kailasa Temple with a professional guide at your own pace.",
-    highlights: [
-      "2-day private guided experience",
-      "Ajanta's ancient Buddhist paintings",
-      "Ellora's iconic Kailasa Temple",
-      "Comfortable AC vehicle throughout",
-      "Flexible schedule & pickup",
-    ],
-    note: "English-speaking guide included. Vehicle choice affects final pricing.",
+    description: "Marvel at the monolithic Kailasa Temple and 34 extraordinary rock-cut caves spanning Hindu, Buddhist and Jain traditions. One of India's greatest archaeological wonders.",
+    highlights: ["Kailasa Temple visit", "34 caves across 3 faiths", "Private AC vehicle"],
+    note: "Guide available as add-on. Pricing varies by group.",
   },
   {
     id: 3,
     image: "/shirdi.jfif",
-    location: "Aurangabad, Maharashtra",
-    title: "3-Day Shirdi Darshan with Ajanta & Ellora Cave Tour Package",
-    duration: "3 Days",
-    tags: ["Popular", "Spiritual"],
+    location: "Shirdi, Maharashtra",
+    title: "Shirdi Sai Baba Darshan",
+    duration: "1 Day",
+    tags: ["Spiritual", "Pilgrimage"],
     accent: "#E05A1A",
-    description: "Combine spiritual devotion with historical exploration on this affordable 3-day tour. Begin with the sacred Sai Baba Temple in Shirdi, then journey through the ancient Buddhist caves of Ajanta and the magnificent rock-cut temples of Ellora.",
-    highlights: [
-      "Shirdi Sai Baba Temple darshan",
-      "Ajanta Caves Buddhist art & paintings",
-      "Ellora's Kailasa Temple & rock-cut caves",
-      "Private AC vehicle with driver",
-      "Hotel suggestions & flexible itinerary",
-    ],
-    note: "Guide available as add-on. Pricing varies by vehicle & group size.",
+    description: "Visit the sacred Shirdi Sai Baba Temple and experience the divine aura of one of Maharashtra's most revered pilgrimage destinations. Peaceful, comfortable and well organised.",
+    highlights: ["Sai Baba Temple darshan", "Dwarkamai & Chavadi visit", "Safe AC travel"],
+    note: "Available daily. Flexible pickup from your location.",
   },
   {
     id: 4,
-    image: "/bhimashankar.jpg",
-    location: "Pune to Aurangabad, Maharashtra",
-    title: "Pune to Aurangabad — 3-Day Jyotirlinga & Heritage Tour",
-    duration: "3 Days",
-    tags: ["Spiritual", "Jyotirlinga"],
+    image: "/ajantacaves.jpg",
+    location: "Buldhana, Maharashtra",
+    title: "Lonar Crater Lake Tour",
+    duration: "1 Day",
+    tags: ["Nature", "Unique"],
     accent: "#E05A1A",
-    description: "Embark on a soul-stirring 3-day journey from Pune to Aurangabad, visiting the sacred Bhimashankar Jyotirlinga, Trimbakeshwar Temple, Grishneshwar Temple, and the UNESCO-listed Ellora Caves. A perfect blend of spirituality and architectural heritage.",
-    highlights: [
-      "Bhimashankar Jyotirlinga temple visit",
-      "Trimbakeshwar & Grishneshwar temples",
-      "Ellora Caves & Kailasa Temple",
-      "Scenic Pune–Aurangabad drive",
-      "Private AC vehicle with experienced driver",
-    ],
-    note: "Guide available as add-on. Final pricing based on vehicle & group size.",
+    description: "Explore the Lonar Crater — one of the world's only saltwater meteorite impact craters, surrounded by ancient temples and lush forest. A rare and unforgettable natural wonder.",
+    highlights: ["Meteorite crater lake", "Ancient temples on crater rim", "Private AC vehicle"],
+    note: "Best visited early morning. Pickup from Aurangabad.",
   },
   {
     id: 5,
-    image: "/ajanta2.jpeg",
-    location: "Pune, Maharashtra",
-    title: "3-Day Ajanta & Ellora Private Tour Package Departing from Pune",
-    duration: "3 Days",
-    tags: ["From Pune", "UNESCO"],
+    image: "/bibikamaqbara.webp",
+    location: "Aurangabad, Maharashtra",
+    title: "Aurangabad City Tour",
+    duration: "1 Day",
+    tags: ["Sightseeing", "History"],
     accent: "#E05A1A",
-    description: "Discover the timeless wonders of Ajanta and Ellora on this ultimate 3-day private guided tour departing from Pune. Explore ancient rock-cut temples, Buddhist paintings, the Kailasa Temple, and Aurangabad's historic landmarks — all in supreme comfort.",
-    highlights: [
-      "Departs from Pune with door pickup",
-      "Ajanta & Ellora UNESCO cave tours",
-      "Aurangabad city heritage sightseeing",
-      "Professional English-speaking guide",
-      "Comfortable AC vehicle throughout",
-    ],
-    note: "Hotel arrangements available on request. Pricing varies by group size.",
+    description: "Discover the City of Gates — Bibi Ka Maqbara, Daulatabad Fort, Panchakki watermill and the scenic Aurangabad Caves. A full-day guided tour through Marathwada's heritage.",
+    highlights: ["Bibi Ka Maqbara (Mini Taj)", "Daulatabad Fort", "Panchakki & Aurangabad Caves"],
+    note: "Includes all major city landmarks. Guide available.",
   },
   {
     id: 6,
-    image: "/bibikamaqbara.webp",
-    location: "Shirdi, Maharashtra",
-    title: "Shirdi to Ellora & Ajanta — 2-Day Private Sightseeing Tour",
-    duration: "2 Days",
-    tags: ["From Shirdi", "Heritage"],
+    image: "/ellora2.jpg",
+    location: "Aurangabad, Maharashtra",
+    title: "Aurangabad Heritage City Tour",
+    duration: "1 Day",
+    tags: ["Heritage", "Culture"],
     accent: "#E05A1A",
-    description: "Starting from the spiritual town of Shirdi, this 2-day guided tour takes you to the magnificent UNESCO World Heritage Sites of Ellora and Ajanta Caves. A seamless blend of pilgrimage and heritage exploration with private comfortable transportation.",
-    highlights: [
-      "Departs from Shirdi",
-      "Ellora Caves & Kailasa Temple",
-      "Ajanta's ancient Buddhist murals",
-      "Private AC transportation",
-      "Optional English-speaking guide",
-    ],
-    note: "Flexible pickup from Shirdi hotels. Pricing varies by vehicle & date.",
+    description: "An in-depth city heritage tour covering Aurangabad Caves, Bibi Ka Maqbara, Soneri Mahal, Chhatrapati Shivaji Maharaj Museum and other landmark sites of historic Aurangabad.",
+    highlights: ["Soneri Mahal & Shivaji Museum", "Bibi Ka Maqbara", "Aurangabad Caves"],
+    note: "Customisable itinerary. AC vehicle & driver included.",
   },
   {
     id: 7,
-    image: "/ellora2.jpg",
-    location: "Aurangabad to Hampi",
-    title: "8-Day Road Journey — Aurangabad Caves to Hampi Ruins Heritage Trail",
-    duration: "8 Days",
-    tags: ["Heritage Trail", "Multi-City"],
-    accent: "#E05A1A",
-    description: "An epic 8-day heritage road trip from Aurangabad to Hampi — covering Ellora, Ajanta, Bijapur, and the magnificent ruins of Vijayanagara Empire at Hampi. Perfect for history lovers who want to experience the grandeur of medieval India in one unforgettable journey.",
-    highlights: [
-      "Ajanta & Ellora UNESCO caves",
-      "Bijapur's Gol Gumbaz & Ibrahim Rauza",
-      "Hampi's Vijayanagara Empire ruins",
-      "8 days of immersive heritage travel",
-      "Private AC vehicle with experienced driver",
-    ],
-    note: "Hotel bookings available on request. Itinerary customisable.",
-  },
-  {
-    id: 8,
-    image: "/Kailasa.jpg",
-    location: "Mumbai, Maharashtra",
-    title: "Mumbai to Aurangabad — 3-Day Ajanta & Ellora Caves Private Tour",
+    image: "/bhimashankar.jpg",
+    location: "Maharashtra, India",
+    title: "Jyotirlinga Pilgrimage Tour",
     duration: "3 Days",
-    tags: ["From Mumbai", "UNESCO"],
+    tags: ["Spiritual", "Jyotirlinga"],
     accent: "#E05A1A",
-    description: "Escape the city and journey from Mumbai to the timeless rock-cut wonders of Ajanta and Ellora on this 3-day private tour. Explore 2,000-year-old Buddhist cave paintings, the monolithic Kailasa Temple, and the historic city of Aurangabad — all in one memorable trip.",
-    highlights: [
-      "Departs from Mumbai with door pickup",
-      "Ajanta Caves — ancient Buddhist paintings",
-      "Ellora Caves — Kailasa Temple",
-      "Aurangabad sightseeing included",
-      "Private AC vehicle & professional driver",
-    ],
-    note: "English guide available as add-on. Pricing based on vehicle & group size.",
-  },
-  {
-    id: 9,
-    image: "/shirdi2.png",
-    location: "Shirdi, Maharashtra",
-    title: "Shirdi to Ellora & Ajanta — 2-Day Heritage Sightseeing Tour",
-    duration: "2 Days",
-    tags: ["From Shirdi", "Heritage"],
-    accent: "#E05A1A",
-    description: "Begin your journey from the spiritual town of Shirdi and explore two of India's most magnificent UNESCO World Heritage Sites — the Ellora Caves with its iconic Kailasa Temple and the Ajanta Caves with their ancient Buddhist murals. A perfect 2-day getaway combining history, art, and architecture in complete comfort.",
-    highlights: [
-      "Departs directly from Shirdi",
-      "Ellora Caves & the monolithic Kailasa Temple",
-      "Ajanta's 2,000-year-old Buddhist paintings",
-      "Private AC vehicle with experienced driver",
-      "Optional English-speaking guide available",
-    ],
-    note: "Flexible hotel pickup in Shirdi. Final pricing based on vehicle choice & group size.",
+    description: "A sacred journey through Maharashtra's most revered Jyotirlinga temples — Bhimashankar, Trimbakeshwar, Grishneshwar, Shirdi, Shani Shingnapur, Parli Vaijnath and Nagnath.",
+    highlights: ["7 sacred Jyotirlinga temples", "Shirdi & Shani Shingnapur", "Private AC vehicle"],
+    note: "Itinerary customisable. Hotel suggestions available.",
   },
 ];
 
@@ -191,7 +118,7 @@ const TourCard = ({ tour, index }) => {
       ref={ref}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className="bg-white rounded-2xl overflow-hidden shadow-md cursor-pointer group"
+      className="bg-white rounded-2xl overflow-hidden shadow-md cursor-pointer group flex flex-col"
       style={{
         opacity: inView ? 1 : 0,
         transform: inView
@@ -282,7 +209,7 @@ const TourCard = ({ tour, index }) => {
       </div>
 
       {/* ── Card body ── */}
-      <div className="p-5">
+      <div className="p-5 flex flex-col flex-1">
         {/* Title */}
         <h3
           className="font-heading font-bold text-base mb-2 leading-snug transition-colors duration-300"
@@ -291,13 +218,10 @@ const TourCard = ({ tour, index }) => {
           {tour.title}
         </h3>
 
-
-
-
         {/* Description */}
         <p className="text-gray-500 text-xs leading-relaxed mb-4">{tour.description}</p>
 
-        {/* Highlights — each item slides in slightly on hover */}
+        {/* Highlights */}
         <div className="mb-4">
           <p className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Tour Highlights</p>
           <ul className="flex flex-col gap-1.5">
@@ -328,16 +252,14 @@ const TourCard = ({ tour, index }) => {
           {tour.note}
         </p>
 
-        {/* CTA */}
-        <div className="pt-3 border-t border-gray-100">
+        {/* CTA — pushed to bottom */}
+        <div className="pt-3 border-t border-gray-100 mt-auto">
           <a
             href={`https://wa.me/919890363536?text=Hi%2C%20I%20want%20to%20book%20the%20tour%3A%20${encodeURIComponent(tour.title)}`}
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-bold text-white w-full justify-center px-4 py-2.5 rounded-xl transition-all duration-300"
             style={{
-              background: hovered
-                ? `linear-gradient(135deg, ${tour.accent}, ${tour.accent}bb)`
-                : tour.accent,
+              background: hovered ? `linear-gradient(135deg, ${tour.accent}, ${tour.accent}bb)` : tour.accent,
               transform: hovered ? "scale(1.03)" : "scale(1)",
               boxShadow: hovered ? `0 6px 20px -4px ${tour.accent}88` : "none",
             }}
@@ -374,30 +296,20 @@ const BestTours = () => {
           }}
         >
           {/* Top badge */}
-          {/* <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-full px-4 py-1.5 mb-4">
-            <span className="w-2 h-2 bg-[#E05A1A] rounded-full animate-pulse" />
-            <span className="text-[#E05A1A] text-xs font-bold uppercase tracking-widest">Capital Travels</span>
-          </div> */}
+          <div className="inline-flex items-center gap-2 border border-[#E05A1A]/30 rounded-full px-4 py-1.5 mb-5"
+            style={{ background: "rgba(224,90,26,0.08)" }}>
+            <span className="w-1.5 h-1.5 bg-[#E05A1A] rounded-full animate-pulse" />
+            <span className="text-[#E05A1A] text-xs font-semibold uppercase tracking-widest">Our Tour Packages</span>
+          </div>
 
-          <h2 className="font-heading font-black text-3xl md:text-3xl lg:text-5xl text-gray-900 mb-4 leading-tight">
-            Discover the Best Tours
-            <span className="block text-[#E05A1A]">of Your Choice</span>
+          <h2 className="font-heading font-black text-3xl md:text-4xl text-[#1A1A2E] mb-4 leading-tight">
+            Handcrafted Journeys Across
+            <span className="block text-[#E05A1A]">Maharashtra & Beyond</span>
           </h2>
 
-          <p className="text-gray-500 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
-            Handcrafted itineraries designed around Aurangabad's greatest treasures — from UNESCO caves to sacred pilgrimages. Every tour comes with AC vehicles, expert guides, and 40+ years of trusted service.
+          <p className="text-gray-500 text-base max-w-xl mx-auto leading-relaxed">
+            Caves, pilgrimages, heritage cities — every tour includes AC vehicle, experienced driver, and 40+ years of trusted service.
           </p>
-
-          {/* Divider with icon */}
-          <div className="flex items-center justify-center gap-3 mt-6">
-            <div className="h-px w-16 bg-gradient-to-r from-transparent to-orange-300" />
-            <div className="w-8 h-8 bg-[#E05A1A] rounded-full flex items-center justify-center">
-              <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
-              </svg>
-            </div>
-            <div className="h-px w-16 bg-gradient-to-l from-transparent to-orange-300" />
-          </div>
         </div>
 
         {/* ── Tour Cards Grid ── */}

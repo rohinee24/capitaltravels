@@ -1,23 +1,21 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { Link } from "react-router-dom";
 
-const imgAjanta      = "/ajantacaves.jpg";
-const imgEllora      = "/ellora.jpg";
-const imgShirdi      = "/shirdi.jfif";
-const imgBhimashankar = "/bhimashankar.jpg";
-const imgAurangabad  = "/bibikamaqbara.webp";
+const imgAjanta      = "/padmapani.jpg";
+const imgEllora      = "/kailasa_hd.jpg";
+const imgShirdi      = "/shirdi_hd.jpg";
+const imgBhimashankar = "/maqbara_hd.jpg";
+const imgAurangabad  = "/shirdi_hd.jpg";
 
 const slides = [
   {
     id: 1,
     image: imgAjanta,
     location: "Ajanta Caves, Maharashtra",
-  
-    title: "Step Into History at",
-titleHighlight: "The Timeless Ajanta Caves",
-sub: "Journey through ancient Buddhist heritage, where magnificent murals, intricate sculptures, and centuries-old rock-cut architecture bring India's glorious past to life.",
-    
-    cta: "Book This Tour",
+    title: "Padmapani —",
+    titleHighlight: "The Jewel of Ajanta Caves",
+    sub: "Witness the world-famous Padmapani painting, a 1,500-year-old Buddhist masterpiece at Ajanta — a UNESCO World Heritage Site.",
+    cta: "Book Ajanta Tour",
     ctaLink: "/explore",
     accent: "#F47B3B",
     overlay: "from-[#1A1A2E]/75 via-[#1A1A2E]/40 to-transparent",
@@ -26,11 +24,9 @@ sub: "Journey through ancient Buddhist heritage, where magnificent murals, intri
     id: 2,
     image: imgEllora,
     location: "Ellora Caves, Maharashtra",
-  
-    title: "Witness the Wonder of",
-titleHighlight: "Ellora's Magnificent Kailasa Temple",
-sub: "Explore an extraordinary masterpiece carved from a single rock. Discover 34 remarkable caves showcasing the artistic brilliance of Hindu, Buddhist, and Jain traditions.",
-   
+    title: "Kailasa Temple —",
+    titleHighlight: "Carved from a Single Rock",
+    sub: "The Kailasa Temple at Ellora is one of the greatest architectural achievements in history — an entire temple carved from a single mountain of rock.",
     cta: "Explore Ellora",
     ctaLink: "/explore",
     accent: "#fbbf24",
@@ -39,30 +35,26 @@ sub: "Explore an extraordinary masterpiece carved from a single rock. Discover 3
   {
     id: 3,
     image: imgBhimashankar,
-    location: "Shirdi, Maharashtra",
-  
-   title: "Discover Peace Through",
-titleHighlight: "Maharashtra's Sacred Jyotirlingas",
-sub: "Embark on a spiritual journey through Shirdi, Trimbakeshwar, Bhimashankar, and Grishneshwar. Experience divine blessings, sacred traditions, and unforgettable moments of devotion.",
-   
-    cta: "View Package",
-    ctaLink: "/explore",
-    accent: "#c084fc",
-    overlay: "from-[#1a0a2e]/75 via-[#2a0a3e]/40 to-transparent",
-  },
-  {
-    id: 4,
-    image: imgAurangabad,
     location: "Aurangabad, Maharashtra",
-   
-    title: "Uncover the Heritage of",
-titleHighlight: "Aurangabad's Historic Landmarks",
-sub: "From the majestic Bibi Ka Maqbara to the mighty Daulatabad Fort, explore architectural wonders, ancient caves, and fascinating stories that shaped this historic city.",
-   
+    title: "Bibi Ka Maqbara —",
+    titleHighlight: "The Mini Taj of Aurangabad",
+    sub: "Built in 1668, Bibi Ka Maqbara is Aurangabad's most iconic landmark — a magnificent tribute inspired by the Taj Mahal, surrounded by lush Mughal gardens.",
     cta: "Book City Tour",
     ctaLink: "/explore",
     accent: "#4ade80",
     overlay: "from-[#0a2a1a]/75 via-[#0a3a20]/40 to-transparent",
+  },
+  {
+    id: 4,
+    image: imgShirdi,
+    location: "Shirdi, Maharashtra",
+    title: "Sai Baba of Shirdi —",
+    titleHighlight: "A Sacred Pilgrimage Awaits",
+    sub: "Experience the divine blessing of Shirdi Sai Baba — one of Maharashtra's most revered spiritual destinations, drawing millions of devotees from across India.",
+    cta: "Book Shirdi Tour",
+    ctaLink: "/explore",
+    accent: "#c084fc",
+    overlay: "from-[#1a0a2e]/75 via-[#2a0a3e]/40 to-transparent",
   },
 ];
 
@@ -102,6 +94,7 @@ const Hero = () => {
             src={s.image}
             alt={s.title}
             className="w-full h-full object-cover object-center"
+            style={{ filter: "brightness(0.95) contrast(1.05) saturate(1.1)" }}
           />
           <div className={`absolute inset-0 bg-gradient-to-r ${s.overlay}`} />
           <div className="absolute inset-0 bg-black/40" />
@@ -129,7 +122,7 @@ const Hero = () => {
           </h1>
 
           {/* Description — hidden on very small screens */}
-          <p className="hidden sm:block text-gray-200 text-sm md:text-base mb-4 leading-relaxed max-w-xl drop-shadow">
+          <p className="hidden sm:block text-gray-200 text-md md:text-base mb-4 leading-relaxed max-w-xl drop-shadow">
             {slide.sub}
           </p>
           {/* Short version for mobile */}

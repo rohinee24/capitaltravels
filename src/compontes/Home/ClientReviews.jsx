@@ -218,10 +218,10 @@ const ClientReviews = () => {
             <div className="text-left">
               <p className="text-white font-bold text-sm">Capital Travels</p>
               <div className="flex items-center gap-2">
-                <span className="text-white font-black text-2xl leading-none">4.8</span>
+                <span className="text-white font-black text-2xl leading-none">4.9</span>
                 <Stars count={5} />
               </div>
-              <p className="text-gray-300 text-xs mt-0.5">203 Reviews · Google</p>
+              <p className="text-gray-300 text-xs mt-0.5">118 Reviews · Google</p>
             </div>
           </div>
         </div>
