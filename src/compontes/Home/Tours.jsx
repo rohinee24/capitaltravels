@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 const tours = [
   {
     title: "Ajanta & Ellora Caves",
-    duration: "1 Day",
+    // duration: "1 Day",
     price: "₹5,000",
     priceNote: "per group",
     tags: ["UNESCO Heritage", "History"],
@@ -93,9 +93,9 @@ of Your Choice
                   ))}
                 </div>
                 {/* Duration badge */}
-                <div className="absolute top-4 right-4 bg-white/20 backdrop-blur border border-white/30 rounded-lg px-3 py-1 text-white text-xs font-semibold">
+                {/* <div className="absolute top-4 right-4 bg-white/20 backdrop-blur border border-white/30 rounded-lg px-3 py-1 text-white text-xs font-semibold">
                   ⏱ {t.duration}
-                </div>
+                </div> */}
               </div>
 
               {/* Body */}

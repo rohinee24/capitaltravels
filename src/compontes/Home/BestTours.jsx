@@ -180,9 +180,9 @@ const TourCard = ({ tour, index }) => {
         </div>
 
         {/* Duration badge */}
-        <div className="absolute top-3 right-3 bg-white/90 backdrop-blur-sm rounded-lg px-2.5 py-1 text-xs font-bold text-gray-700 shadow-sm">
+        {/* <div className="absolute top-3 right-3 bg-white/90 backdrop-blur-sm rounded-lg px-2.5 py-1 text-xs font-bold text-gray-700 shadow-sm">
           ⏱ {tour.duration}
-        </div>
+        </div> */}
 
         {/* Location pill — slides up on hover */}
         <div
